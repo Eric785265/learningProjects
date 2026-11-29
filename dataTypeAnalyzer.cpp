@@ -1,5 +1,6 @@
 #include <iostream>
 #include <cctype> // For std::toupper
+#include <iomanip>
 
 int main()
 {
@@ -62,14 +63,14 @@ int main()
 	//   Boolean value: true
 	//   Boolean as number: 1
 	//   Boolean size: 1 bytes
-	std::cout << "Boolean value: " << boolean << '\n';
+	std::cout << "Boolean value: " << std::boolapha boolean << '\n';
 	std::cout << "Boolean as a number: " << static_cast<int>(boolean) << '\n';
 	std::cout << "Boolean size: " << sizeof(boolean) << " bytes\n";
 
 	// TODO: Convert integer to double and display
 	// Example output:
 	//   Integer to double: 42.0
-	std::cout << "Integer to double: " << static_cast<double>(number) << '\n';
+	std::cout << std::fixed << setPrecision(1) << "Integer to double: " << static_cast<double>(number) << '\n';
 
 	// TODO: Convert double to integer (truncation) and display
 	// Example output:
@@ -79,12 +80,12 @@ int main()
 	// TODO: Convert character to uppercase and display
 	// Example output:
 	//   Character to uppercase: A
-	std::cout << "Character to uppercase: " << toupper(letter) << '\n';
+	std::cout << "Character to uppercase: " << static_cast<char>(toupper(letter)) << '\n';
 
 	// TODO: Display the next character (current char + 1)
 	// Example output:
 	//   Next character: B
-	std::cout << "Next character: " << letter + 1 << '\n';
+	std::cout << "Next character: " << static_cast<char>(letter + 1) << '\n';
 
 	return 0;
 }
