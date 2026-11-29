@@ -63,14 +63,14 @@ int main()
 	//   Boolean value: true
 	//   Boolean as number: 1
 	//   Boolean size: 1 bytes
-	std::cout << "Boolean value: " << std::boolapha boolean << '\n';
+	std::cout << "Boolean value: " << std::boolalpha << boolean << '\n';
 	std::cout << "Boolean as a number: " << static_cast<int>(boolean) << '\n';
 	std::cout << "Boolean size: " << sizeof(boolean) << " bytes\n";
 
 	// TODO: Convert integer to double and display
 	// Example output:
 	//   Integer to double: 42.0
-	std::cout << std::fixed << setPrecision(1) << "Integer to double: " << static_cast<double>(number) << '\n';
+	std::cout << std::fixed << std::setprecision(1) << "Integer to double: " << static_cast<double>(number) << '\n';
 
 	// TODO: Convert double to integer (truncation) and display
 	// Example output:
