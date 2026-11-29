@@ -2,9 +2,21 @@
 
 // TODO: Create a function celsiusToFahrenheit that takes celsius and returns fahrenheit
 // Formula: fahrenheit = (celsius * 9/5) + 32
+double fahrenheit;
+double celsius;
+double celsiusToFahrenheit (double)
+{
+	fahrenheit = (celsius * 9/5) +32;
+	return fahrenheit;
+}
 
 // TODO: Create a function fahrenheitToCelsius that takes fahrenheit and returns celsius
 // Formula: celsius = (fahrenheit - 32) * 5/9
+double fahrenheitToCelsius (double)
+{
+	celsius = (fahrenheit - 32) * 5/9;
+	return celsius;
+}
 
 int main()
 {
