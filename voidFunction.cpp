@@ -14,6 +14,7 @@ void displayWelcome()
 // 4. Quit
 void displayMenu ()
 {
+	std::cout << "Menu\n";
 	std::cout << "1. Add\n";
 	std::cout << "2. Subtract\n";
 	std::cout << "3. Multiply\n";
