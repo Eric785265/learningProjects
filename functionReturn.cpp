@@ -6,7 +6,7 @@ double fahrenheit;
 double celsius;
 double celsiusToFahrenheit (double)
 {
-	fahrenheit = (celsius * (9.0/5.0)) +32.0;
+	fahrenheit = (celsius * 9.0/5.0) + 32.0;
 	return fahrenheit;
 }
 
@@ -14,7 +14,7 @@ double celsiusToFahrenheit (double)
 // Formula: celsius = (fahrenheit - 32.0) * 5.0/9.0
 double fahrenheitToCelsius (double)
 {
-	celsius = (fahrenheit - 32.0) * (5.0/9.0);
+	celsius = (fahrenheit - 32.0) * 5.0/9.0;
 	return celsius;
 }
 
