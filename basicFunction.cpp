@@ -5,11 +5,15 @@
 void greet()
 {
     // It should print "Hello, C++ Programmer!" to the console
+	std::cout << "Hello, C++ Programmer!\n";
 }
 
 int main()
 {
     // TODO: Call the greet function three times
+	greet();
+	greet();
+	greet();
 
     return 0;
 }
