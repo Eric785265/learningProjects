@@ -31,14 +31,14 @@ int main()
 	// TODO: Prompt and read a boolean (as 1 or 0)
 	std::cout << "Enter 1 for true, 0 for false: ";
 	std::cin >> boolean;
-	std::cout << '\n'
+	std::cout << '\n';
 
 	// TODO: Display integer value and its size in bytes using sizeof()
 	// Example output:
 	//   Integer value: 42
 	//   Integer size: 4 bytes
 	std::cout << "Integer value: " << number << '\n';
-	std::cout << "Integer size: " sizeof(int) << " bytes\n";
+	std::cout << "Integer size: " << sizeof(int) << " bytes\n";
 
 	// TODO: Display double value and its size in bytes
 	// Example output: 
@@ -69,12 +69,12 @@ int main()
 	// TODO: Convert integer to double and display
 	// Example output:
 	//   Integer to double: 42.0
-	std::cout << "Integer to double: " << static_case<double>(number) << '\n';
+	std::cout << "Integer to double: " << static_cast<double>(number) << '\n';
 
 	// TODO: Convert double to integer (truncation) and display
 	// Example output:
 	//   Double to integer (truncated): 3
-	std::cout << "Double to integer (truncated): " << static_case<int>(decimal) << '\n';
+	std::cout << "Double to integer (truncated): " << static_cast<int>(decimal) << '\n';
 
 	// TODO: Convert character to uppercase and display
 	// Example output:
@@ -84,7 +84,7 @@ int main()
 	// TODO: Display the next character (current char + 1)
 	// Example output:
 	//   Next character: B
-	std::cout << "Next character: " << char + 1 << '\n';
+	std::cout << "Next character: " << letter + 1 << '\n';
 
 	return 0;
 }
