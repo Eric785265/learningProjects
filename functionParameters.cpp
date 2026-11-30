@@ -1,0 +1,23 @@
+#include <iostream>
+
+// TODO: Create a function calculateArea that takes width and height parameters
+// and returns the area (width * height)
+
+// TODO: Create a function calculatePerimeter that takes width and height parameters
+// and returns the perimeter (2 * (width + height))
+
+int main()
+{
+    // Arguments for a 5x3 rectangle
+    int width{5};
+    int height{3};
+
+    // TODO: Calculate and display area and perimeter for the 5x3 rectangle
+    // Expected output:
+    // Rectangle (5 x 3):
+    std::cout << "Rectangle (" << width << " x " << height << "):" << '\n';
+    // Area: 15
+    // Perimeter: 16
+
+    return 0;
+}
