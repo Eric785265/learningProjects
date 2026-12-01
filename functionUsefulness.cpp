@@ -4,6 +4,7 @@
 // and returns the area (length * width)
 double calculateRectangleArea (double length, double width)
 {
+	double area;
 	area = length * width;
 	return area;
 }
