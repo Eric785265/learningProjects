@@ -27,7 +27,7 @@ int main()
     	int result = a + b;
 
     // TODO: Uncomment this debug output, and fix the #ifdef
-#ifdef
+#ifdef DEBUG_MODE
     	std::cout << "DEBUG: Result is " << result << '\n';
 #endif
 
