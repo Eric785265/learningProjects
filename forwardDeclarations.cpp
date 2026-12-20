@@ -2,6 +2,10 @@
 
 // TODO: Add forward declarations for the math functions here
 // Function signatures: int add(int, int), int subtract(int, int), etc.
+int add (int, int);
+int subtract (int, int);
+int multiply (int, int);
+int divide (int, int);
 
 int main()
 {
@@ -21,3 +25,23 @@ int main()
 // subtract(a, b) a - b
 // multiply(a, b) a * b
 // divide(a, b) a / b
+add (int a, int b)
+{
+	int sum;
+	return sum = a + b;
+}
+subtract (int a, int b)
+{
+	int difference;
+	return difference = a - b;
+}
+multiply (int a, int b)
+{
+	int product;
+	return product = a * b;
+}
+divide (int a, int b)
+{
+	int quotient;
+	return quotient = a / b;
+} 
