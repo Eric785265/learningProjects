@@ -8,7 +8,7 @@
 int main()
 {
     std::cout << "Simple Calculator" << '\n';
-	std::cout << "C++ standard: " << __cplusplus << '\n';
+	std::cout << "C++ Standard: " << __cplusplus << '\n';
 	std::cout << "Line: " << __LINE__ << '\n';
 
 	int a = 15;
