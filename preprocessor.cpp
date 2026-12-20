@@ -8,11 +8,7 @@
 int main()
 {
     std::cout << "Simple Calculator" << '\n';
-
-    // TODO: Use built-in macros to print:
-    // - C++ standard version using __cplusplus
-    // - Line number using __LINE__ (IMPORTANT: make sure you place it on the right line!)
-	std::cout << "C++ standard version using " << __cplusplus << '\n';
+	std::cout << "C++ standard: " << __cplusplus << '\n';
 	std::cout << "Line: " << __LINE__ << '\n';
 
 	int a = 15;
