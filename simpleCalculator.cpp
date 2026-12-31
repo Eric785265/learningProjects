@@ -26,10 +26,10 @@ int add (number1, number2)
 
 // TODO: Create a function called subtract that takes two ints and returns a - b
 // Another processing function
-int subtract
+int subtract (number1, number2)
 {
 	int diff;
-	return diff = a - b;
+	return diff = number - number2;
 }
 
 int main()
