@@ -8,28 +8,52 @@
 // TODO: Create a function called getNumber that returns an int
 // It should read a number from the user using std::cin
 // This demonstrates the INPUT step of program design
+int getNumber()
+{
+	int number;
+	std::cin >> number;
+	return number;
+}
 
 // TODO: Create a function called add that takes two ints and returns their sum
 // This demonstrates the PROCESSING step
+int add (number1, number2)
+{
+	int sum;
+	return sum = number1 + number 2;
+}
+	
 
 // TODO: Create a function called subtract that takes two ints and returns a - b
 // Another processing function
+int subtract
+{
+	int diff;
+	return diff = a - b;
+}
 
 int main()
 {
     // TODO: Following the design process:
 
     // Step 1 (Input): Prompt and get first number
-    std::cout << "Enter first number: ";
-    // Call getNumber() here
+	  // Call getNumber() here
+	std::cout << "Enter first number: ";
+	int number1 = getnumber();
+  
 
     // Step 1 (Input): Prompt and get second number
-    std::cout << "Enter second number: ";
-    // Call getNumber() here
+       // Call getNumber() here
+	std::cout << "Enter second number: ";
+	int number2 = getnumber();
 
     // Step 2 (Process): Calculate sum and difference using your functions
+	add (number1, number2);
+	subtract (number1, number2);
 
     // Step 3 (Output): Display the results
+	std::cout << "Sum: " << sum << '\n';
+	std::cout << "Difference: " << diff << '\n';
 
     // Print: "Sum: <sum>"
 
