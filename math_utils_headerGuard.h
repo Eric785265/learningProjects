@@ -6,6 +6,9 @@
 
 // TODO: Add a forward declaration for the add function
 // TODO: Add a forward declaration for the multiply function
+#pragma once
+int add(int, int);
+int multiply(int, int);
 
 int add(int a, int b)
 {
