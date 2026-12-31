@@ -20,7 +20,7 @@ int getNumber()
 int add (int number1, int number2)
 {
 	int sum;
-	sum = number1 + number 2;
+	sum = number1 + number2;
 	return sum;
 }
 	
