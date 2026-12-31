@@ -1,10 +1,10 @@
-#include "math_utils.h"
+#include "math_utils_headerGuard.h"
 #include <iostream>
 
-// Including "math_utils.h" again here (multiple times) to demonstrate that header guards prevent errors
+// Including "math_utils_headerGuard.h" again here (multiple times) to demonstrate that header guards prevent errors
 // Without header guards, this would cause redefinition errors
-#include "math_utils.h"
-#include "math_utils.h"
+#include "math_utils_headerGuard.h"
+#include "math_utils_headerGuard.h"
 
 int main()
 {
