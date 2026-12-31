@@ -17,19 +17,21 @@ int getNumber()
 
 // TODO: Create a function called add that takes two ints and returns their sum
 // This demonstrates the PROCESSING step
-int add (number1, number2)
+int add (int number1, int number2)
 {
 	int sum;
-	return sum = number1 + number 2;
+	sum = number1 + number 2;
+	return sum;
 }
 	
 
 // TODO: Create a function called subtract that takes two ints and returns a - b
 // Another processing function
-int subtract (number1, number2)
+int subtract (int number1, int number2)
 {
 	int diff;
-	return diff = number - number2;
+	diff = number - number2;
+	return diff;
 }
 
 int main()
@@ -39,17 +41,17 @@ int main()
     // Step 1 (Input): Prompt and get first number
 	  // Call getNumber() here
 	std::cout << "Enter first number: ";
-	int number1 = getnumber();
+	int number1 = getNumber();
   
 
     // Step 1 (Input): Prompt and get second number
        // Call getNumber() here
 	std::cout << "Enter second number: ";
-	int number2 = getnumber();
+	int number2 = getNumber();
 
     // Step 2 (Process): Calculate sum and difference using your functions
-	add (number1, number2);
-	subtract (number1, number2);
+	int sum = add (number1, number2);
+	int diff = subtract (number1, number2);
 
     // Step 3 (Output): Display the results
 	std::cout << "Sum: " << sum << '\n';
