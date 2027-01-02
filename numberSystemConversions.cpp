@@ -9,7 +9,7 @@ int main()
     // - octal: 255 (0 prefix)
 
     int decimal{ 255 };
-    int binary{ 0b1111' 1111' };
+    int binary{ 0b1111'1111 };
     int hexadecimal{ 0xFF };
     int octal{ 0377 };
 
