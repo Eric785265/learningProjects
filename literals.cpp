@@ -10,9 +10,9 @@ int main()
 
 	int decimal{ 42 };
 	int hex{ 0x2A };
-	float floatVal{ 0.3f };
+	float floatVal{ 3.14f };
 	double doubleVal{ 3.14159 };
-	char letter{ "A" };
+	char letter{ 'A' };
 
     // TODO: Print each variable with its type label
     // Also print a string literal directly (no variable needed)
@@ -22,7 +22,7 @@ int main()
     //   Double: 3.14159
     //   Char: A
     //   String: Hello, World!
-	std::cout << "Integer: " << decimal << "(hex: " << hex << ")\n";
+	std::cout << "Integer: " << decimal << " (hex: " << hex << ")\n";
 	std::cout << "Float: " << floatVal << '\n';
 	std::cout << "Double: " << doubleVal << '\n';
 	std::cout << "Char: " << letter << '\n';
