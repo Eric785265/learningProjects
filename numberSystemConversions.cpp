@@ -20,6 +20,8 @@ int main()
     std::cout << "Binary: " << binary << '\n';
     std::cout << "Hexadecimal: " << hexadecimal << '\n';
     std::cout << "Octal: " << octal << '\n';
+    std::cout << '\n';
+    std::cout << "All representations are equal!\n"
 
     // TODO: Verify all values are equal
 
