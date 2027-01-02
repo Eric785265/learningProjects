@@ -9,9 +9,9 @@ int main()
     // - octal: 255 (0 prefix)
 
     int decimal{ 255 };
-    int binary{ 0b0010'0101'0101 };
-    int hexadecimal{ 0x255 };
-    int octal{ 0255 };
+    int binary{ 0b1111' 1111 };
+    int hexadecimal{ 0xFF };
+    int octal{ 0377 };
 
     // TODO: Print each value to verify they're all equal
     // - All should print as 255 in decimal output
