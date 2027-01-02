@@ -7,7 +7,7 @@
 double readCelsiusTemperature()
 {
 	double celsius;
-	std::cout << "Enter temperature in Celsius: \n";
+	std::cout << "Enter temperature in Celsius: ";
 	std::cin >> celsius;
 	return celsius;
 }
