@@ -12,7 +12,7 @@ int main()
 	int hex{ 0x2A };
 	float floatVal{ 0.3f };
 	double doubleVal{ 3.14159 };
-	char letter{ A };
+	char letter{ "A" };
 
     // TODO: Print each variable with its type label
     // Also print a string literal directly (no variable needed)
