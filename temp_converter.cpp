@@ -4,7 +4,7 @@
 // TODO: Implement readCelsiusTemperature()
 // - Prompt user with "Enter temperature in Celsius: "
 // - Read and return the temperature value
-double celsius readCelsiusTemperature()
+double readCelsiusTemperature()
 {
 	double celsius;
 	std::cout << "Enter temperature in Celsius: \n";
@@ -16,7 +16,7 @@ double celsius readCelsiusTemperature()
 // TODO: Implement celsiusToFahrenheit(double celsius)
 // - Convert Celsius to Fahrenheit using: F = C * 9.0/5.0 + 32
 // - Return the result
-double fahrenheit celsiusToFahrenheit(double celsius)
+double celsiusToFahrenheit(double celsius)
 {
 	double fahrenheit;
 	fahrenheit = celsius * 9/5 + 32;
