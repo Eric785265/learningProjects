@@ -15,9 +15,9 @@ int main()
     //
     // Step 3: Display the result
     //   - Call displayResult() with the original Celsius temp and converted Fahrenheit temp
-	double readCelsiusTemperature();
-	double celsiusToFahrenheit(double);
-	displayResult(double, double);
+	double celsius = readCelsiusTemperature();
+	double fahrenheit = celsiusToFahrenheit(double celsius);
+	displayResult(double celsius, double fahrenheit);
 
     return 0;
 }
