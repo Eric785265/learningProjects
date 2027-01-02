@@ -14,7 +14,7 @@ double readCelsiusTemperature()
 
 
 // TODO: Implement celsiusToFahrenheit(double celsius)
-// - Convert Celsius to Fahrenheit using: F = C * 9/5 + 32
+// - Convert Celsius to Fahrenheit using: F = C * 9.0/5.0 + 32
 // - Return the result
 double celsiusToFahrenheit(double celsius)
 {
